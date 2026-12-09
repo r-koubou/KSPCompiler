@@ -1,6 +1,12 @@
 CHANGELOG
 =========
 
+## v1.1.7
+
+### Maintenance Release
+
+- Updated dependencies version
+
 ## v1.1.6
 
 ### Maintenance Release
